@@ -1,0 +1,71 @@
+:root {
+    --primary-color: #6f4e37;
+    --dark-color: #241812;
+    --accent-color: #c68b59;
+    --background-color: #f7f3ee;
+    --white-color: #ffffff;
+    --text-color: #30251f;
+    --discount-color: #b83232;
+    --muted-color: #777777;
+    --font-family: Tahoma, Arial, sans-serif;
+    --border-radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+.hero,
+.categories,
+.special-offers,
+.featured-products,
+.store-advantages {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories h2,
+.special-offers h2,
+.featured-products h2,
+.store-advantages h2 {
+    font-size: 28px;
+    text-align: center;
+    color: var(--dark-color);
+    margin-bottom: 24px;
+}
