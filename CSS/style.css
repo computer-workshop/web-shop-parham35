@@ -215,3 +215,124 @@ select {
     padding: 16px;
 }
 
+.special-offers,
+.featured-products {
+    padding: 40px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--white-color);
+    border-radius: var(--border-radius);
+    padding: 16px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.product-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.product-card h3 {
+    font-size: 18px;
+    margin: 12px 0px 8px;
+}
+
+.product-card h3 a:hover {
+    color: var(--primary-color);
+}
+
+.product-card p {
+    font-size: 14px;
+    color: var(--muted-color);
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin: 12px 0 8px;
+}
+
+.product-card h3 a:hover {
+    color: var(--primary-color);
+}
+
+.product-card p {
+    font-size: 14px;
+    color: var(--muted-color);
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.product-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.price {
+    color: var(--primary-color);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.old-price {
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background-color: var(--discount-color);
+    color: var(--white-color);
+
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.add-to-cart {
+    width: 100%;
+    padding: 10px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: var(--dark-color);
+}
+
