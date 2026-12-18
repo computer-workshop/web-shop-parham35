@@ -69,3 +69,66 @@ select {
     color: var(--dark-color);
     margin-bottom: 24px;
 }
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    padding: 16px 5%;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    height: 65px;
+    width: auto;
+    display: block;
+    filter: brightness(0) invert(1);
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.navigation a {
+    transition: color 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--accent-color);
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 26px;
+}
+
+#cart-count {
+    position: absolute;
+    top: -8px;
+    left: -10px;
+
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+    font-size: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
