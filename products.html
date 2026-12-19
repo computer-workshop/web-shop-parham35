@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>300 | محصولات</title>
+    <link rel="icon" href="images/logo1.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html"> <img src="images/logo2.png   " alt="300"></a>
+
+        <nav class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">خانه</a>
+                </li>
+
+                <li>
+                    <a href="products.html" class="active"
+                       aria-current="page">محصولات</a>
+                </li>
+
+                <li>
+                    <a href="cart.html">سبد خرید</a>
+                </li>
+
+                <li>
+                    <a href="orders.html">سفارش‌های من</a>
+                </li>
+            </ul>
+        </nav>
+
+        <a class="cart-icon" href="cart.html"
+           aria-label="سبد خرید">
+            🛒
+            <span id="cart-count">2</span>
+        </a>
+
+    </header>
+
+    <main class="products-page">
+
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">محصولات</span>
+        </nav>
+
+        <h1 class="page-title">همه محصولات</h1>
+
+        <div class="products-toolbar">
+
+            <div class="search-box">
+                <label for="search">جست‌وجوی محصولات</label>
+            
+                <input type="search"
+                       id="search"
+                       name="search"
+                       placeholder="نام محصول را وارد کنید...">
+            </div>
+        
+            <div class="filters">
+            
+                <button type="button"
+                        class="active"
+                        data-category="all">
+                         همه
+                </button>
+            
+                <button type="button"
+                        data-category="beans">
+                           قهوه دانه‌ای
+                </button>
+            
+                <button type="button"
+                        data-category="ground">
+                            قهوه آسیاب‌شده
+                </button>
+            
+                <button type="button"
+                        data-category="instant">
+                        قهوه فوری
+                </button>
+            
+            </div>
+        
+        </div>
+
+        <div class="product-grid">
+
+                <article class="product-card"
+                     data-id="1"
+                     data-category="beans">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-1.jpg"
+                        alt="قهوه عربیکا">
+
+                        <span class="discount-badge">
+                        20٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه عربیکا</a>
+                    </h3>
+
+                    <p>قهوه‌ای خوش‌عطر با طعمی متعادل</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۵۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۴۰۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="2"
+                     data-category="beans">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-2.jpg"
+                        alt="قهوه روبوستا">
+
+                        <span class="discount-badge">
+                        20٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه روبوستا</a>
+                    </h3>
+
+                    <p>قهوه‌ای قوی با طعمی تلخ و کافئین بالا</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۴۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۳۲۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"   
+                     data-id="3"
+                     data-category="ground">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-3.jpg"
+                        alt="اسپرسو آسیاب شده">
+
+                        <span class="discount-badge">
+                        10٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">اسپرسو آسیاب شده</a>
+                    </h3>
+
+                    <p>قهوه‌ای خوش‌عطر و غلیظ، مناسب تهیه اسپرسو</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۳۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۲۷۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="4"
+                     data-category="instant">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-3.jpg"
+                        alt="قهوه فوری کلاسیک">
+
+                        <span class="discount-badge">
+                        10٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه فوری کلاسیک</a>
+                    </h3>
+
+                    <p>طعم اصیل قهوه با آماده‌سازی سریع و آسان</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۲۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۱۸۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article> 
+                
+                <article class="product-card"
+                     data-id="5"
+                     data-category="beans">
+
+                    <a class="product-image" href="product.html">
+                       <img src="images/product-5.jpg"
+                         alt="قهوه کلمبیا">
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه کلمبیا</a>
+                    </h3>
+
+                    <p>دانه قهوه خوش‌عطر کلمبیایی</p>
+
+                    <div class="product-prices">
+                        <span class="price">۵۵۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                       افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="6"
+                     data-category="ground">
+
+                    <a class="product-image" href="product.html">
+                       <img src="images/product-6.jpg"
+                         alt="قهوه ترک">
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه ترک</a>
+                    </h3>
+
+                    <p>قهوه‌ای با آسیاب بسیار ریز، عطری غنی و طعمی سنتی</p>
+
+                    <div class="product-prices">
+                        <span class="price">۲۵۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                       افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="7"
+                     data-category="ground">
+
+                    <a class="product-image" href="product.html">
+                       <img src="images/product-7.jpg"
+                         alt="قهوه فرانسه">
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه فرانسه</a>
+                    </h3>
+
+                    <p>قهوه‌ای خوش‌عطر و ملایم، مناسب دم‌آوری روزانه</p>
+
+                    <div class="product-prices">
+                        <span class="price">۲۹۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                       افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="8"
+                     data-category="instant">
+
+                    <a class="product-image" href="product.html">
+                       <img src="images/product-8.jpg"
+                         alt="قهوه فوری گلد">
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه فوری گلد</a>
+                    </h3>
+
+                    <p>قهوه‌ای فوری با طعمی لطیف و رایحه‌ای دلپذیر</p>
+
+                    <div class="product-prices">
+                        <span class="price">۳۲۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                       افزودن به سبد
+                    </button>
+
+                </article>
+
+        </div>
+       
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-links">
+
+           <h2>لینک‌های دسترسی سریع</h2>
+
+            <ul>
+               <li><a href="index.html">خانه</a></li>
+              <li><a href="products.html">محصولات</a></li>
+              <li><a href="cart.html">سبد خرید</a></li>
+              <li><a href="orders.html">سفارش‌های من</a></li>
+            </ul>
+
+       </div>
+
+        <div class="developer-info">
+
+          <h2>مشخصات سازنده</h2>
+
+          <p><strong>پرهام بادی</strong></p>
+          <p>شماره دانشجویی: 405521117</p>
+
+          <a href="https://github.com/parham35"
+             target="_blank" rel="noopener">
+              صفحه GitHub
+          </a>
+
+        </div>
+
+      <p>© تمامی حقوق برای فروشگاه 300 محفوظ است.</p>
+
+    </footer>
+
+</body>
+
+</html>
