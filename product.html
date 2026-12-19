@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>300 | محصولات</title>
+    <link rel="icon" href="images/logo1.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html"> <img src="images/logo2.png   " alt="300"></a>
+
+        <nav class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">خانه</a>
+                </li>
+
+                <li>
+                    <a href="products.html" class="active"
+                       aria-current="page">محصولات</a>
+                </li>
+
+                <li>
+                    <a href="cart.html">سبد خرید</a>
+                </li>
+
+                <li>
+                    <a href="orders.html">سفارش‌های من</a>
+                </li>
+            </ul>
+        </nav>
+
+        <a class="cart-icon" href="cart.html"
+           aria-label="سبد خرید">
+            🛒
+            <span id="cart-count">2</span>
+        </a>
+
+    </header>
+
+    <main class="product-details-page">
+
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+
+            <a href="index.html">خانه</a>
+            <span>/</span>
+
+            <a href="products.html">محصولات</a>
+            <span>/</span>
+
+            <span aria-current="page">قهوه عربیکا</span>
+
+        </nav>
+
+        <section class="product-details" data-id="1">
+                
+            <div class="detail-image">
+                <img src="images/product-1.jpg" alt="قهوه عربیکا">
+                <span class="discount-badge">20٪ تخفیف</span>
+            </div>
+        
+            <div class="purchase-info">
+            
+                <h1>قهوه عربیکا</h1>
+            
+                <p class="stock-status">موجود در انبار</p>
+            
+                <div class="product-prices">
+                    <del class="old-price">۵۰۰٬۰۰۰ تومان</del>
+                    <span class="price">۴۰۰٬۰۰۰ تومان</span>
+                </div>
+            
+                <div class="purchase-options">
+                
+                    <div class="purchase-option">
+                        <label for="weight">وزن محصول</label>
+                    
+                        <select id="weight" name="weight">
+                            <option value="250">۲۵۰ گرم</option>
+                            <option value="500">۵۰۰ گرم</option>
+                        </select>
+                    </div>
+                
+                    <div class="purchase-option">
+                        <label for="quantity">تعداد</label>
+                    
+                        <input type="number" id="quantity"
+                               name="quantity" min="1" value="1">
+                    </div>
+                
+                </div>
+            
+                <a class="add-to-cart detail-cart-button" href="cart.html">
+                    افزودن به سبد خرید
+                </a>
+            
+            </div>
+
+        </section>
+
+        <section class="product-description">
+
+            <h2>توضیحات محصول</h2>
+
+            <p>
+                قهوه عربیکا با عطر دلپذیر و طعمی متعادل،
+                انتخابی مناسب برای دوستداران قهوه است.
+            </p>
+        
+        </section>
+
+        <section class="product-specifications">
+        
+            <h2>مشخصات محصول</h2>
+        
+            <table class="specifications-table">
+                <tbody>
+                    <tr>
+                        <th scope="row">نوع قهوه</th>
+                        <td>عربیکا</td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">شکل محصول</th>
+                        <td>دانه قهوه</td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">طعم</th>
+                        <td>متعادل</td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">وزن قابل انتخاب</th>
+                        <td>۲۵۰ و ۵۰۰ گرم</td>
+                    </tr>
+                </tbody>
+            </table>
+        
+        </section>
+
+        <section class="related-products">
+
+            <h2>محصولات مشابه</h2>
+
+            <div class="product-grid">
+            
+                <article class="product-card"
+                     data-id="2"
+                     data-category="beans">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-2.jpg"
+                        alt="قهوه روبوستا">
+
+                        <span class="discount-badge">
+                        20٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه روبوستا</a>
+                    </h3>
+
+                    <p>قهوه‌ای قوی با طعمی تلخ و کافئین بالا</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۴۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۳۲۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article>
+                
+                <article class="product-card"   
+                     data-id="3"
+                     data-category="ground">
+
+                    <a class="product-image" href="product.html">
+
+                        <img src="images/product-3.jpg"
+                        alt="اسپرسو آسیاب شده">
+
+                        <span class="discount-badge">
+                        10٪ تخفیف
+                        </span>
+
+                    </a>
+
+                    <h3>
+                        <a href="product.html">اسپرسو آسیاب شده</a>
+                    </h3>
+
+                    <p>قهوه‌ای خوش‌عطر و غلیظ، مناسب تهیه اسپرسو</p>
+
+                    <div class="product-prices">
+                        <del class="old-price">۳۰۰٬۰۰۰ تومان</del>
+                        <span class="price">۲۷۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                         افزودن به سبد
+                    </button>
+
+                </article>
+
+                <article class="product-card"
+                     data-id="5"
+                     data-category="beans">
+
+                    <a class="product-image" href="product.html">
+                       <img src="images/product-5.jpg"
+                         alt="قهوه کلمبیا">
+                    </a>
+
+                    <h3>
+                        <a href="product.html">قهوه کلمبیا</a>
+                    </h3>
+
+                    <p>دانه قهوه خوش‌عطر کلمبیایی</p>
+
+                    <div class="product-prices">
+                        <span class="price">۵۵۰٬۰۰۰ تومان</span>
+                    </div>
+
+                    <button type="button" class="add-to-cart">
+                       افزودن به سبد
+                    </button>
+
+                </article>
+
+            </div>
+        
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-links">
+
+           <h2>لینک‌های دسترسی سریع</h2>
+
+            <ul>
+               <li><a href="index.html">خانه</a></li>
+              <li><a href="products.html">محصولات</a></li>
+              <li><a href="cart.html">سبد خرید</a></li>
+              <li><a href="orders.html">سفارش‌های من</a></li>
+            </ul>
+
+       </div>
+
+        <div class="developer-info">
+
+          <h2>مشخصات سازنده</h2>
+
+          <p><strong>پرهام بادی</strong></p>
+          <p>شماره دانشجویی: 405521117</p>
+
+          <a href="https://github.com/parham35"
+             target="_blank" rel="noopener">
+              صفحه GitHub
+          </a>
+
+        </div>
+
+      <p>© تمامی حقوق برای فروشگاه 300 محفوظ است.</p>
+
+    </footer>
+
+</body>
+
+</html>
