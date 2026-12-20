@@ -1035,3 +1035,60 @@ body {
     }
 }
 
+
+.orders-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto 60px;
+}
+
+.orders-table-wrapper {
+    background-color: var(--white-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 18px 16px;
+    text-align: right;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}   
+
+.orders-table th {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.orders-table th:nth-child(3) {
+    width: 35%;
+}
+
+
+.orders-table tbody tr + tr {
+    border-top: 1px solid #e6ddd3;
+}
+
+.orders-table tbody tr:nth-child(even) {
+    background-color: var(--background-color);
+}
+
+.orders-table td:last-child {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+#orders-empty {
+    display: none;
+    text-align: center;
+    background-color: var(--white-color);
+    border-radius: var(--border-radius);
+    padding: 30px;
+}
