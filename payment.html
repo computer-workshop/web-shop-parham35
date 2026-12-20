@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>300 | صفحه پرداخت </title>
+    <link rel="icon" href="images/logo1.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html"> <img src="images/logo2.png   " alt="300"></a>
+
+        <nav class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">خانه</a>
+                </li>
+
+                <li>
+                    <a href="products.html">محصولات</a>
+                </li>
+
+                <li>
+                    <a href="cart.html" class="active"
+                       aria-current="page">سبد خرید</a>
+                </li>
+
+                <li>
+                    <a href="orders.html">سفارش‌های من</a>
+                </li>
+            </ul>
+        </nav>
+
+        <a class="cart-icon" href="cart.html"
+           aria-label="سبد خرید">
+            🛒
+            <span id="cart-count">2</span>
+        </a>
+
+    </header>
+
+    <main class="payment-page">
+
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span>/</span>
+            <a href="cart.html">سبد خرید</a>
+            <span>/</span>
+            <span aria-current="page">پرداخت</span>
+        </nav>
+
+        <h1 class="page-title">تکمیل سفارش</h1>
+
+        <form id="payment-form" class="payment-form"
+              action="success.html" method="get">
+
+            <h2>اطلاعات ارسال</h2>
+
+            <div class="form-fields">
+
+                <div class="form-group">
+                    <label for="full-name">نام و نام خانوادگی</label>
+                    <input type="text" id="full-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">شماره تلفن</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+
+                    <label for="province">استان</label>
+                                
+                    <select id="province" required>
+                    
+                        <option value="" disabled selected>انتخاب استان</option>
+                        <option value="tehran">تهران</option>
+                        <option value="qazvin">قزوین</option>
+                        <option value="alborz">البرز</option>
+                        <option value="isfahan">اصفهان</option>
+                        <option value="fars">فارس</option>
+                        <option value="razavi-khorasan">خراسان رضوی</option>
+                    
+                    </select>
+                
+                </div>
+                
+                <div class="form-group">
+                
+                    <label for="postal-code">کد پستی</label>
+                
+                    <input type="text" id="postal-code"
+                           inputmode="numeric"
+                           maxlength="10"
+                           pattern="[0-9۰-۹٠-٩]{10}" required>
+                
+                </div>
+
+                <div class="form-group full-width">
+
+                    <label for="address">نشانی</label>
+
+                    <textarea id="address" rows="4" required></textarea>
+
+                </div>
+
+                <fieldset class="shipping-options full-width">
+
+                    <legend>روش ارسال</legend>
+                                
+                    <div class="shipping-option">
+                    
+                        <input type="radio" id="standard"
+                               name="shipping" value="standard"
+                               checked required>
+                    
+                        <label for="standard">پست عادی</label>
+                    
+                    </div>
+                
+                    <div class="shipping-option">
+                    
+                        <input type="radio" id="express"
+                               name="shipping" value="express">
+                    
+                        <label for="express">پست پیشتاز</label>
+                    
+                    </div>
+                
+                </fieldset>
+
+            </div>
+
+            <button type="submit" class="add-to-cart payment-submit">
+                ثبت سفارش
+            </button>
+
+        </form>
+
+        <a class="continue-shopping" href="cart.html">
+            بازگشت به سبد خرید
+        </a>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-links">
+
+           <h2>لینک‌های دسترسی سریع</h2>
+
+            <ul>
+               <li><a href="index.html">خانه</a></li>
+              <li><a href="products.html">محصولات</a></li>
+              <li><a href="cart.html">سبد خرید</a></li>
+              <li><a href="orders.html">سفارش‌های من</a></li>
+            </ul>
+
+       </div>
+
+        <div class="developer-info">
+
+          <h2>مشخصات سازنده</h2>
+
+          <p><strong>پرهام بادی</strong></p>
+          <p>شماره دانشجویی: 405521117</p>
+
+          <a href="https://github.com/parham35"
+             target="_blank" rel="noopener">
+              صفحه GitHub
+          </a>
+
+        </div>
+
+      <p>© تمامی حقوق برای فروشگاه 300 محفوظ است.</p>
+
+    </footer>
+
+</body>
+
+</html>
