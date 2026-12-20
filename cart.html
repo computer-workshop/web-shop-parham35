@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>300 | سبد خرید</title>
+    <link rel="icon" href="images/logo1.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html"> <img src="images/logo2.png   " alt="300"></a>
+
+        <nav class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">خانه</a>
+                </li>
+
+                <li>
+                    <a href="products.html">محصولات</a>
+                </li>
+
+                <li>
+                    <a href="cart.html" class="active"
+                       aria-current="page">سبد خرید</a>
+                </li>
+
+                <li>
+                    <a href="orders.html">سفارش‌های من</a>
+                </li>
+            </ul>
+        </nav>
+
+        <a class="cart-icon" href="cart.html"
+           aria-label="سبد خرید">
+            🛒
+            <span id="cart-count">2</span>
+        </a>
+
+    </header>
+
+    <main class="cart-page">
+
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span>/</span>
+            <span aria-current="page">سبد خرید</span>
+        </nav>
+
+        <h1 class="page-title">سبد خرید</h1>
+
+        <div id="cart-empty">
+            <p>سبد خرید شما خالی است.</p>
+
+            <a class="continue-shopping" href="products.html">
+                مشاهده محصولات
+            </a>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+
+                <div id="cart-items">
+
+                    <article class="cart-item" data-id="1">
+
+                        <div class="cart-item-info">
+                        
+                            <img src="images/product-1.jpg" alt="قهوه عربیکا">
+                        
+                            <div>
+                                <h2>قهوه عربیکا</h2>
+                                <p>قیمت واحد: ۴۰۰٬۰۰۰ تومان</p>
+                            </div>
+                        
+                        </div>
+                    
+                        <div class="quantity-control">
+                            <button type="button">+</button>
+                            <span class="quantity">1</span>
+                            <button type="button">−</button>
+                        </div>
+                    
+                        <div class="cart-item-total">
+                            <span>جمع</span>
+                            <strong>۴۰۰٬۰۰۰ تومان</strong>
+                        </div>
+                    
+                        <button class="remove-item" type="button">
+                            حذف
+                        </button>
+                    
+                    </article>
+
+                    <article class="cart-item" data-id="2">
+                    
+                        <div class="cart-item-info">
+                        
+                            <img src="images/product-2.jpg" alt="قهوه روبوستا">
+                        
+                            <div>
+                                <h2>قهوه روبوستا</h2>
+                                <p>قیمت واحد: ۳۲۰٬۰۰۰ تومان</p>
+                            </div>
+                        
+                        </div>
+                    
+                        <div class="quantity-control">
+                            <button type="button">+</button>
+                            <span class="quantity">1</span>
+                            <button type="button">−</button>
+                        </div>
+                    
+                        <div class="cart-item-total">
+                            <span>جمع</span>
+                            <strong>۳۲۰٬۰۰۰ تومان</strong>
+                        </div>
+                    
+                        <button class="remove-item" type="button">
+                            حذف
+                        </button>
+                    
+                    </article>
+
+                </div>
+
+                <a class="continue-shopping" href="products.html">
+                    ادامه خرید
+                </a>
+
+            </section>
+
+            <aside class="order-summary">
+
+                <h2>خلاصه سفارش</h2>
+                            
+                <div class="summary-row">
+                    <span>جمع کل</span>
+                    <span>۷۲۰٬۰۰۰ تومان</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>هزینه ارسال</span>
+                    <span>رایگان</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>تخفیف</span>
+                    <span>۰ تومان</span>
+                </div>
+                
+                <div class="summary-row summary-total">
+                    <span>مبلغ نهایی</span>
+                    <strong id="cart-total">۷۲۰٬۰۰۰ تومان</strong>
+                </div>
+                
+                <a class="add-to-cart checkout-button" href="payment.html">
+                    پرداخت
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-links">
+
+           <h2>لینک‌های دسترسی سریع</h2>
+
+            <ul>
+               <li><a href="index.html">خانه</a></li>
+              <li><a href="products.html">محصولات</a></li>
+              <li><a href="cart.html">سبد خرید</a></li>
+              <li><a href="orders.html">سفارش‌های من</a></li>
+            </ul>
+
+       </div>
+
+        <div class="developer-info">
+
+          <h2>مشخصات سازنده</h2>
+
+          <p><strong>پرهام بادی</strong></p>
+          <p>شماره دانشجویی: 405521117</p>
+
+          <a href="https://github.com/parham35"
+             target="_blank" rel="noopener">
+              صفحه GitHub
+          </a>
+
+        </div>
+
+      <p>© تمامی حقوق برای فروشگاه 300 محفوظ است.</p>
+
+    </footer>
+
+</body>
+
+</html>
