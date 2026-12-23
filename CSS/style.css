@@ -1301,3 +1301,55 @@ body {
     }
 
 }
+
+/* Hamburger menu */
+
+#menu-toggle {
+    display: none;
+    background-color: transparent;
+    color: var(--white-color);
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 4px 12px;
+
+
+}
+
+@media (max-width: 600px) {
+
+    #menu-toggle {
+        display: block;
+    }
+
+    #main-nav {
+        display: none;
+        width: 100%;
+        order: 1;
+    }
+
+    #main-nav.active {
+        display: block;
+    }
+
+    #main-nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    #main-nav a {
+        display: block;
+        padding: 8px 12px;
+    }
+
+}
+
+a, button {
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.15s ease;
+}
+
+a:active, button:active {
+    transform: scale(0.95);
+}
