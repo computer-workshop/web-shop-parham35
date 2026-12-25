@@ -1,20 +1,46 @@
-function addProductToCart(product) {
+function readProductCard(card) {
+
+    const oldPrice = card.querySelector(".old-price");
+    const discount = card.querySelector(".discount-badge");
+
+    return {
+        id: Number(card.dataset.id),
+        name: card.dataset.name,
+        price: Number(card.dataset.price),
+        category: card.dataset.category,
+        image: card.querySelector("img").getAttribute("src"),
+        description: card.querySelector("p").textContent.trim(),
+
+        oldPrice: oldPrice ? oldPrice.textContent.trim() : "",
+        discount: discount ? discount.textContent.trim() : ""
+    };
+
+}
+
+
+function addProductToCart(product, qty = 1) {
 
     const cart = getCart();
 
     const existingProduct = cart.find(function (item) {
 
-        return item.id === product.id;
+        return String(item.id) === String(product.id);
 
     });
 
     if (existingProduct) {
 
-        existingProduct.qty += product.qty;
+        existingProduct.qty += qty;
 
     } else {
 
-        cart.push(product);
+        cart.push({
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            image: product.image,
+            qty: qty
+        });
 
     }
 
@@ -22,27 +48,38 @@ function addProductToCart(product) {
 
 }
 
-const cards = document.querySelectorAll(".product-card");
 
-for (const card of cards) {
+const productCards = document.querySelectorAll(".product-card");
 
-    const button = card.querySelector(".add-to-cart");
+for (const card of productCards) {
 
-    button.addEventListener("click", function () {
+    const addButton = card.querySelector(".add-to-cart");
 
-        const product = {
+    addButton.addEventListener("click", function () {
 
-            id: Number(card.dataset.id),
-            name: card.dataset.name,
-            price: Number(card.dataset.price),
-            image: card.querySelector("img").getAttribute("src"),
-            qty: 1
-
-        };
+        const product = readProductCard(card);
 
         addProductToCart(product);
 
     });
+
+
+    const productLinks = card.querySelectorAll('a[href="product.html"]');
+
+    for (const link of productLinks) {
+
+        link.addEventListener("click", function () {
+
+            const product = readProductCard(card);
+
+            localStorage.setItem(
+                "selectedProduct",
+                JSON.stringify(product)
+            );
+
+        });
+
+    }
 
 }
 
